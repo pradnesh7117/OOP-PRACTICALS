@@ -1,0 +1,24 @@
+1. Add employee
+2. Display employees
+3. Exit
+Enter your choice: 1
+
+Enter employee ID: E101
+Enter full name: Rahul Sharma
+Enter department: Computer Science
+Enter designation: Manager
+
+Employee record saved.
+
+1. Add employee
+2. Display employees
+3. Exit
+Enter your choice: 2
+
+ID | Name | Department | Designation
+E101 | Rahul Sharma | Computer Science | Manager
+
+1. Add employee
+2. Display employees
+3. Exit
+Enter your choice: 3
